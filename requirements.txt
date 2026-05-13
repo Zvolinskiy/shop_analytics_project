@@ -1,0 +1,5 @@
+pandas
+tabulate
+matplotlib
+sqlalchemy
+psycopg2-binary
